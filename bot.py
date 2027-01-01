@@ -28,8 +28,8 @@ from telegram.ext import (
 from keep_alive import keep_alive
 
 # ================= YOUR CREDENTIALS =================
-TOKEN = "8740758744:AAF551GI6y42aXKDWdvHrM04yanX4Wo0Uj0"
-DEFAULT_ADMIN_ID = 6945991387
+TOKEN = "8884502795:AAFk7g_7kby9aIwJDWLDrKpT0YTACXIbqZM"
+DEFAULT_ADMIN_ID = 7759434394
 
 SETTINGS_FILE = "bot_settings.json"
 USER_PAYMENTS_FILE = "user_payments.json"
